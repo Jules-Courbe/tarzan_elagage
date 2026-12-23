@@ -1,0 +1,33 @@
+# Exemple de bloc Nginx pour tarzan-elagage.fr
+# À intégrer dans le fichier de configuration du vhost du domaine.
+server {
+    listen 80;
+    listen [::]:80;
+    server_name tarzan-elagage.fr www.tarzan-elagage.fr;
+
+    root /var/www/tarzan-elagage;
+    index index.html;
+
+    # Anciennes URLs publiques : redirections permanentes vers les URLs propres.
+    location = /index.html {
+        return 301 /;
+    }
+
+    # L'accueil propre et l'accueil physique utilisent exactement le même fichier.
+    location = / {
+        try_files /index.html =404;
+    }
+
+    location ~ ^/(.+)/index\.html$ {
+        return 301 /$1/;
+    }
+
+    location ~ ^/(.+)\.html$ {
+        return 301 /$1/;
+    }
+
+    # Sert automatiquement index.html dans chaque dossier.
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

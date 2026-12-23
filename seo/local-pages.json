@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Péaule",
+    "slug": "peaule",
+    "postal_code": "56130",
+    "department": "Morbihan",
+    "city_image": "peaule-placeholder.svg",
+    "hero_image": "arbre0.jpeg",
+    "gallery_images": ["arbre1.jpeg", "pornichet.jpeg", "photo.jpg"],
+    "title": "Élagage à Péaule | Élagueur local | Tarzan Élagage",
+    "description": "Tarzan Élagage, élagueur basé à Péaule, réalise l'élagage, l'abattage, la taille des arbres et l'entretien des extérieurs dans le secteur.",
+    "intro": "Basé à Péaule, Tarzan Élagage accompagne les particuliers et les professionnels qui souhaitent entretenir ou sécuriser leurs arbres. L'intervention peut concerner un arbre isolé, une haie haute, un terrain à dégager ou un accès délicat. Décrivez votre besoin pour recevoir un devis adapté.",
+    "local": "Depuis Péaule, l'entreprise intervient dans le secteur indiqué sur le site et étudie chaque demande selon l'accès, l'environnement et la nature des travaux. La proximité du point de départ permet d'échanger simplement sur les contraintes de votre terrain.",
+    "neighbors": ["Le Guerno", "Marzan", "Noyal-Muzillac", "Muzillac"],
+    "faq": [
+      ["Quels travaux d'élagage sont proposés à Péaule ?", "Tarzan Élagage propose notamment la taille du bois mort, l'éclaircie, la taille architecturée, la mise en sécurité et l'accompagnement de descentes de branches."],
+      ["L'entreprise intervient-elle pour un arbre difficile d'accès ?", "Oui, les travaux sur corde font partie des compétences présentées par Tarzan Élagage. La faisabilité est étudiée après description du site et de ses accès."],
+      ["Comment demander un devis d'élagage à Péaule ?", "Vous pouvez utiliser le formulaire de contact ou appeler directement Tarzan Élagage afin de présenter l'arbre, son environnement et la prestation souhaitée."]
+    ]
+  },
+  {
+    "name": "Muzillac",
+    "slug": "muzillac",
+    "postal_code": "56190",
+    "department": "Morbihan",
+    "city_image": "muzillac-placeholder.svg",
+    "hero_image": "pornichet.jpeg",
+    "gallery_images": ["arbre2.jpeg", "WhatsApp Image 2026-08-06 at 12.55.55.jpeg", "pexels-aboodi-17366297.jpg"],
+    "title": "Élagueur à Muzillac | Taille et abattage d'arbres",
+    "description": "Besoin d'un élagueur à Muzillac ? Tarzan Élagage intervient pour la taille, l'abattage, le démontage et l'entretien des arbres et haies.",
+    "intro": "Tarzan Élagage intervient à Muzillac pour entretenir les arbres, limiter les branches gênantes et sécuriser les abords d'une maison ou d'un terrain. Les prestations sont définies après échange sur la hauteur, l'état de l'arbre et les possibilités d'accès.",
+    "local": "Muzillac fait partie de la zone d'intervention annoncée par Tarzan Élagage. Pour une demande dans la commune, les contraintes de voisinage, de circulation et de réception des branches peuvent être précisées dès la prise de contact.",
+    "neighbors": ["Péaule", "Noyal-Muzillac", "Arzal", "Berric"],
+    "faq": [
+      ["Un élagueur peut-il intervenir pour une taille ponctuelle à Muzillac ?", "Oui, une demande peut porter sur une taille ponctuelle ou sur un entretien à planifier. Le devis dépend de l'arbre et des conditions d'intervention."],
+      ["L'abattage comprend-il le démontage de l'arbre ?", "Selon la situation, l'abattage peut être réalisé avec des techniques de démontage et de rétention. La méthode est choisie en fonction de l'environnement."],
+      ["Que faut-il indiquer pour obtenir un devis ?", "Indiquez la commune, quelques photos si possible, le nombre d'arbres, leur hauteur approximative et les obstacles présents autour du chantier."]
+    ]
+  },
+  {
+    "name": "Redon",
+    "slug": "redon",
+    "postal_code": "35600",
+    "department": "Ille-et-Vilaine",
+    "city_image": "redon-placeholder.svg",
+    "hero_image": "arbre1.jpeg",
+    "gallery_images": ["arbre0.jpeg", "WhatsApp Image 2026-09-16 at 19.04.48.jpeg", "pendule.jpeg"],
+    "title": "Élagage à Redon | Abattage et taille d'arbres",
+    "description": "Tarzan Élagage intervient à Redon pour l'élagage, l'abattage et le démontage d'arbres, la taille de haies et l'entretien des espaces verts.",
+    "intro": "Pour un besoin d'élagage à Redon, Tarzan Élagage étudie les travaux d'entretien, de réduction ou de mise en sécurité des arbres. L'objectif est de choisir une intervention proportionnée à l'arbre et à son environnement, avec une organisation claire du chantier.",
+    "local": "Redon figure parmi les communes desservies par Tarzan Élagage. Une demande peut être étudiée pour un jardin de particulier, un terrain professionnel ou un espace extérieur nécessitant plusieurs prestations complémentaires.",
+    "neighbors": ["Caden", "Nivillac", "Péaule", "Herbignac"],
+    "faq": [
+      ["Quels arbres peuvent être taillés à Redon ?", "La taille est étudiée au cas par cas, selon l'essence, la hauteur, l'état des branches et les objectifs recherchés : entretien, éclaircie ou sécurisation."],
+      ["Proposez-vous aussi le dessouchage après un abattage ?", "Oui, le dessouchage et le rognage de souche sont proposés parmi les services de Tarzan Élagage, selon les conditions d'accès du terrain."],
+      ["Les déchets verts sont-ils évacués ?", "L'évacuation du bois et des déchets verts peut être prévue selon la prestation choisie et précisée dans le devis."]
+    ]
+  },
+  {
+    "name": "Herbignac",
+    "slug": "herbignac",
+    "postal_code": "44410",
+    "department": "Loire-Atlantique",
+    "city_image": "herbignac-placeholder.svg",
+    "hero_image": "WhatsApp Image 2026-08-06 at 12.55.55.jpeg",
+    "gallery_images": ["pornichet0.jpeg", "arbre2.jpeg", "WhatsApp Image 2026-08-06 at 13.00.16.jpeg"],
+    "title": "Élagueur à Herbignac | Élagage et abattage",
+    "description": "Votre élagueur à Herbignac pour la taille des arbres, l'abattage, le démontage, la taille de haies et le débroussaillage.",
+    "intro": "À Herbignac, Tarzan Élagage accompagne les projets qui touchent aux arbres et aux extérieurs : branches à réduire, arbre à démonter, haie à reprendre ou terrain à débroussailler. Chaque intervention est préparée en tenant compte des accès et des zones à préserver.",
+    "local": "Herbignac est incluse dans la zone d'intervention présentée par l'entreprise. Les demandes peuvent être regroupées lorsqu'un même terrain nécessite plusieurs opérations d'entretien, sous réserve de l'étude du chantier.",
+    "neighbors": ["Férel", "Pénestin", "Arzal", "Redon"],
+    "faq": [
+      ["Un élagueur intervient-il aussi pour les haies hautes à Herbignac ?", "Oui, la taille de haies à différentes hauteurs fait partie des prestations proposées, avec une méthode adaptée à la configuration du terrain."],
+      ["Comment sécuriser un arbre fragilisé ?", "Une évaluation sur place permet de déterminer s'il faut tailler certaines branches, démonter l'arbre ou prévoir une autre intervention de mise en sécurité."],
+      ["Le débroussaillage peut-il être associé à l'élagage ?", "Oui, les deux besoins peuvent être décrits dans la même demande afin d'étudier l'organisation globale de l'entretien."]
+    ]
+  },
+  {
+    "name": "Questembert",
+    "slug": "questembert",
+    "postal_code": "56230",
+    "department": "Morbihan",
+    "city_image": "questembert-placeholder.svg",
+    "hero_image": "arbre2.jpeg",
+    "gallery_images": ["photo.jpg", "arbre0.jpeg", "WhatsApp Image 2026-08-06 at 12.55.17.jpeg"],
+    "title": "Élagage à Questembert | Tarzan Élagage",
+    "description": "Tarzan Élagage accompagne vos travaux d'élagage à Questembert : taille, abattage, démontage, dessouchage et entretien des extérieurs.",
+    "intro": "Tarzan Élagage se déplace à Questembert pour les travaux qui demandent une intervention précise sur les arbres. Taille d'entretien, branches mortes, abattage ou dessouchage : la prestation est définie à partir de votre besoin réel et des contraintes du terrain.",
+    "local": "Questembert fait partie des secteurs couverts par Tarzan Élagage. Pour préparer une intervention, il est utile de préciser la proximité des bâtiments, clôtures, lignes ou autres éléments qui peuvent influencer la technique employée.",
+    "neighbors": ["Péaule", "Muzillac", "Caden", "Malansac"],
+    "faq": [
+      ["Quand faire appel à un élagueur à Questembert ?", "Vous pouvez demander un avis lorsque des branches gênent, qu'un arbre doit être entretenu ou qu'une intervention devient nécessaire pour sécuriser les abords."],
+      ["Le démontage est-il possible dans un jardin peu accessible ?", "Les travaux sur corde et les techniques de démontage peuvent être étudiés pour les accès difficiles, sans présumer de la faisabilité avant analyse du site."],
+      ["Le devis est-il adapté à chaque arbre ?", "Oui, le prix dépend notamment de la hauteur, de l'état de l'arbre, de l'accès, de la présence d'obstacles et de l'évacuation souhaitée."]
+    ]
+  },
+  {
+    "name": "Caden",
+    "slug": "caden",
+    "postal_code": "56220",
+    "department": "Morbihan",
+    "city_image": "caden-placeholder.svg",
+    "hero_image": "WhatsApp Image 2026-08-06 at 13.00.16.jpeg",
+    "gallery_images": ["arbre1.jpeg", "pornichet.jpeg", "WhatsApp Image 2026-08-06 at 12.55.00.jpeg"],
+    "title": "Élagueur à Caden | Entretien et abattage d'arbres",
+    "description": "À Caden, Tarzan Élagage réalise l'élagage, la taille des arbres, l'abattage, le dessouchage et l'entretien des espaces verts.",
+    "intro": "À Caden, Tarzan Élagage propose une approche adaptée aux arbres de jardin, aux haies et aux terrains qui demandent un entretien ponctuel. Le premier échange permet de distinguer une taille d'entretien, une mise en sécurité, un abattage ou un besoin de dessouchage.",
+    "local": "Caden est mentionnée dans la zone desservie par Tarzan Élagage. Les demandes provenant de la commune sont étudiées selon la nature du chantier, la période souhaitée et les conditions d'accès à la propriété.",
+    "neighbors": ["Redon", "Questembert", "Malansac", "Péaule"],
+    "faq": [
+      ["Quel service choisir pour des branches mortes à Caden ?", "Une taille sanitaire ou une mise en sécurité peut être envisagée. La solution dépend de l'état des branches et de leur position dans l'arbre."],
+      ["Pouvez-vous retirer une souche après abattage ?", "Oui, le dessouchage mécanique et le rognage de souche font partie des prestations disponibles lorsque l'accès le permet."],
+      ["Intervenez-vous pour des travaux d'espaces verts en complément ?", "Tarzan Élagage propose aussi le débroussaillage, la taille d'arbustes et d'autres opérations d'entretien des espaces verts."]
+    ]
+  },
+  {
+    "name": "Nivillac",
+    "slug": "nivillac",
+    "postal_code": "56130",
+    "department": "Morbihan",
+    "city_image": "nivillac-placeholder.svg",
+    "hero_image": "WhatsApp Image 2026-09-16 at 19.04.48.jpeg",
+    "gallery_images": ["arbre2.jpeg", "photo.jpg", "pornichet0.jpeg"],
+    "title": "Élagage à Nivillac | Élagueur et abattage d'arbres",
+    "description": "Votre élagueur à Nivillac pour l'élagage, l'abattage et le démontage d'arbres, la taille de haies et l'entretien des terrains.",
+    "intro": "Pour un projet à Nivillac, Tarzan Élagage intervient sur les arbres et les haies avec une attention particulière portée à la sécurité et à la propreté du chantier. Les travaux peuvent concerner un entretien courant comme une opération plus technique de démontage.",
+    "local": "Nivillac appartient à la zone d'intervention indiquée par Tarzan Élagage. La demande de devis peut préciser les accès depuis la voie, la place disponible au sol et les éléments à protéger autour de l'arbre.",
+    "neighbors": ["La Roche-Bernard", "Péaule", "Marzan", "Redon"],
+    "faq": [
+      ["Faites-vous la taille des arbres près d'une habitation à Nivillac ?", "Oui, ce type de chantier peut être étudié. Les accès, les distances et les risques autour de l'habitation sont pris en compte pour choisir la méthode."],
+      ["L'abattage après intempéries est-il possible ?", "Tarzan Élagage propose des interventions après tempête selon disponibilité. Contactez l'entreprise avec une description précise de la situation."],
+      ["Comment préparer la visite de l'élagueur ?", "Dégagez si possible l'accès à l'arbre et signalez les contraintes connues. Des photos peuvent aider à préparer le premier échange."]
+    ]
+  },
+  {
+    "name": "Férel",
+    "slug": "ferel",
+    "postal_code": "56130",
+    "department": "Morbihan",
+    "city_image": "ferel-placeholder.svg",
+    "hero_image": "pexels-aboodi-17366297.jpg",
+    "gallery_images": ["arbre0.jpeg", "WhatsApp Image 2026-08-06 at 12.55.17.jpeg", "pornichet.jpeg"],
+    "title": "Élagueur à Férel | Élagage et taille des arbres",
+    "description": "Tarzan Élagage intervient à Férel pour l'élagage, l'abattage, la taille des arbres et des haies, le dessouchage et le débroussaillage.",
+    "intro": "À Férel, Tarzan Élagage répond aux demandes d'entretien et de sécurisation des arbres, des haies et des terrains. Une intervention sur corde peut être étudiée lorsque l'accès au pied de l'arbre ou la place au sol impose une organisation particulière.",
+    "local": "Férel est comprise dans le secteur d'intervention annoncé par Tarzan Élagage. Les travaux sont étudiés sur la base de la situation réelle : hauteur, voisinage, accès, état de l'arbre et évacuation des branches ou du bois.",
+    "neighbors": ["Herbignac", "Pénestin", "Camoël", "Arzal"],
+    "faq": [
+      ["Quel entretien prévoir pour un arbre à Férel ?", "La réponse dépend de l'essence, de l'âge, de la structure et de l'environnement de l'arbre. Une taille adaptée peut viser l'entretien, l'éclaircie ou la sécurité."],
+      ["L'élagueur peut-il intervenir dans un accès étroit ?", "Les techniques sur corde sont proposées pour certains accès difficiles. La faisabilité est toujours confirmée après étude de la configuration."],
+      ["Puis-je demander uniquement la taille d'une haie ?", "Oui, la taille de haies est une prestation distincte. Indiquez la longueur et la hauteur approximatives dans votre demande de devis."]
+    ]
+  }
+]

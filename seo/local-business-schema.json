@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Arborist",
+  "name": "Tarzan Élagage",
+  "description": "Élagueur à Péaule, Tarzan Élagage réalise l'élagage, l'abattage d'arbres, la taille de haies, le dessouchage, l'entretien d'espaces verts et les interventions après tempête dans le Morbihan.",
+  "url": "https://tarzan-elagage.fr/",
+  "image": "https://tarzan-elagage.fr/assets/images/galerie/arbre0.jpeg",
+  "telephone": "+33682594584",
+  "email": "tarzan.elagage56@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Péaule",
+    "postalCode": "56130",
+    "addressCountry": "FR"
+  },
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Morbihan"
+    },
+    {
+      "@type": "City",
+      "name": "Péaule"
+    },
+    {
+      "@type": "City",
+      "name": "Le Guerno"
+    },
+    {
+      "@type": "City",
+      "name": "Marzan"
+    },
+    {
+      "@type": "City",
+      "name": "Limerzel"
+    },
+    {
+      "@type": "City",
+      "name": "Noyal-Muzillac"
+    },
+    {
+      "@type": "City",
+      "name": "Arzal"
+    },
+    {
+      "@type": "City",
+      "name": "Nivillac"
+    },
+    {
+      "@type": "City",
+      "name": "Caden"
+    },
+    {
+      "@type": "City",
+      "name": "La Roche-Bernard"
+    },
+    {
+      "@type": "City",
+      "name": "Béganne"
+    },
+    {
+      "@type": "City",
+      "name": "Muzillac"
+    },
+    {
+      "@type": "City",
+      "name": "Férel"
+    },
+    {
+      "@type": "City",
+      "name": "Billiers"
+    },
+    {
+      "@type": "City",
+      "name": "Camoël"
+    },
+    {
+      "@type": "City",
+      "name": "Questembert"
+    },
+    {
+      "@type": "City",
+      "name": "Malansac"
+    },
+    {
+      "@type": "City",
+      "name": "Redon"
+    },
+    {
+      "@type": "City",
+      "name": "Berric"
+    },
+    {
+      "@type": "City",
+      "name": "Pluherlin"
+    },
+    {
+      "@type": "City",
+      "name": "Rochefort-en-Terre"
+    },
+    {
+      "@type": "City",
+      "name": "Lauzach"
+    },
+    {
+      "@type": "City",
+      "name": "Ambon"
+    },
+    {
+      "@type": "City",
+      "name": "Pénestin"
+    },
+    {
+      "@type": "City",
+      "name": "Herbignac"
+    },
+    {
+      "@type": "City",
+      "name": "Allaire"
+    }
+  ],
+  "serviceType": [
+    "Élagueur",
+    "Élagage",
+    "Abattage d'arbres",
+    "Taille de haies",
+    "Dessouchage",
+    "Entretien d'espaces verts",
+    "Débroussaillage",
+    "Intervention après tempête"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/",
+    "https://www.instagram.com/",
+    "https://share.google/llDykij79IHZHO8C2"
+  ],
+  "@id": "https://tarzan-elagage.fr/#business",
+  "priceRange": "€€"
+}
